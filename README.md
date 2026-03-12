@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Gourav Kumar 👋
 
-<!--
-**gourav-kumar1830/gourav-kumar1830** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Student at DAV College Jalandhar  
+🔐 Aspiring Cybersecurity Professional  
+💻 Learning Python, Linux, and Networking  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- Python
+- Linux (Kali Linux)
+- Networking Fundamentals
+- Wireshark
+- Nmap
+
+---
+
+## Projects
+🔹 Python Port Scanner  
+🔹 Password Strength Checker   
+
+---
+
+## Currently Learning
+- Ethical Hacking
+- Penetration Testing
+- Network Security
+
+---
+
+## Contact
+Email: kalragaurav3633@gmail.com
+LinkedIn: www.linkedin.com/in/gaurav-bca
+
